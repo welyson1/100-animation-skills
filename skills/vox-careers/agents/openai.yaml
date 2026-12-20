@@ -1,0 +1,4 @@
+interface:
+  display_name: "Two Careers · Vox Documentary"
+  short_description: "Trajetórias paralelas · Vox Documentary"
+  default_prompt: "Use $vox-careers para criar uma animação com esta ideia — Compare as temporadas de dois atletas fictícios."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "A Fresh Take · Kinetic Text"
+  short_description: "Apresentar uma assinatura · Kinetic Text"
+  default_prompt: "Use $type-ribbon para criar uma animação com esta ideia — Desdobre a marca geométrica do coletivo."

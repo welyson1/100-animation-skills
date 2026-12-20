@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audience Growth · Premium SaaS"
+  short_description: "Contar uma evolução · Premium SaaS"
+  default_prompt: "Use $saas-growth para criar uma animação com esta ideia — Conte a evolução das inscrições da planilha."

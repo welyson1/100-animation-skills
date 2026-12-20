@@ -1,0 +1,4 @@
+interface:
+  display_name: "In Sync · Kinetic Text"
+  short_description: "Sincronizar controles · Kinetic Text"
+  default_prompt: "Use $type-sync para criar uma animação com esta ideia — Sincronize os controles de Som em dia."

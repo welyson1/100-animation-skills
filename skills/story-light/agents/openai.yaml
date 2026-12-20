@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chasing Light · 2D Storytelling"
+  short_description: "Sugerir vínculo sem diálogo · 2D Storytelling"
+  default_prompt: "Use $story-light para criar uma animação com esta ideia — Dois amigos quase tocam as mãos na parede."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof of Concept · Iman Gadzhi Style"
+  short_description: "Indicar estágio alcançado · Iman Gadzhi Style"
+  default_prompt: "Use $iman-proof para criar uma animação com esta ideia — Mostre a passagem do protótipo ao primeiro teste."

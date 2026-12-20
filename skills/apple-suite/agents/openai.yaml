@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Suite · Apple Style"
+  short_description: "Apresentar um conjunto de funções · Apple Style"
+  default_prompt: "Use $apple-suite para criar uma animação com esta ideia — Apresente seis ferramentas de desenho em duas linhas."

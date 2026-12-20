@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Birth of Banking · Vox Documentary"
+  short_description: "Abrir um caso com documentos · Vox Documentary"
+  default_prompt: "Use $vox-banking para criar uma animação com esta ideia — Como nasceu a feira do bairro em recortes de jornal."

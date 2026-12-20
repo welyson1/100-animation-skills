@@ -1,0 +1,4 @@
+interface:
+  display_name: "On Air · Vox Documentary"
+  short_description: "Repartir tempo ou quantidade · Vox Documentary"
+  default_prompt: "Use $vox-air para criar uma animação com esta ideia — Reparta uma hora entre pesquisa, gravação e edição."

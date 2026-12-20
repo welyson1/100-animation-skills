@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eastern Mediterranean · Maps"
+  short_description: "Localizar uma região pelo deslocamento · Maps"
+  default_prompt: "Use $map-med para criar uma animação com esta ideia — Parta de um veleiro e revele a baía no mapa."

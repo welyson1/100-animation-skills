@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sounding Line · Vox Documentary"
+  short_description: "Explicar uma medição · Vox Documentary"
+  default_prompt: "Use $vox-depth para criar uma animação com esta ideia — Mostre como o sonar mede a profundidade de um lago."

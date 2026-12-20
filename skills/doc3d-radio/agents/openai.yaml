@@ -1,0 +1,4 @@
+interface:
+  display_name: "Signal 88 · 3D Documentary"
+  short_description: "Conectar aparelhos por um sinal · 3D Documentary"
+  default_prompt: "Use $doc3d-radio para criar uma animação com esta ideia — Siga o sinal do rádio até o alto-falante."

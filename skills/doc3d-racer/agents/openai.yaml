@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pocket Racer · 3D Documentary"
+  short_description: "Mostrar que um comando funciona · 3D Documentary"
+  default_prompt: "Use $doc3d-racer para criar uma animação com esta ideia — Mostre o que acontece ao girar o volante de brinquedo."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Block · Iman Gadzhi Style"
+  short_description: "Abrir com um obstáculo · Iman Gadzhi Style"
+  default_prompt: "Use $iman-block para criar uma animação com esta ideia — Um caderno em branco interrompe uma grande ideia."

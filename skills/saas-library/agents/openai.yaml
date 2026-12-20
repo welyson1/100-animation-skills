@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Library · Premium SaaS"
+  short_description: "Destacar uma seleção em acervo · Premium SaaS"
+  default_prompt: "Use $saas-library para criar uma animação com esta ideia — Selecione duas amostras na coleção de áudio."

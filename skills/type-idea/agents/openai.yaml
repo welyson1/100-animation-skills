@@ -1,0 +1,4 @@
+interface:
+  display_name: "An Idea Takes Shape · Kinetic Text"
+  short_description: "Completar uma ideia · Kinetic Text"
+  default_prompt: "Use $type-idea para criar uma animação com esta ideia — Complete a frase Uma ideia ganha corpo."

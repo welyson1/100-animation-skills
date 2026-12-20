@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Last Broadcast · 2D Storytelling"
+  short_description: "Comunicar que alguém escutou · 2D Storytelling"
+  default_prompt: "Use $story-radio para criar uma animação com esta ideia — Uma mensagem distante faz a operadora parar."

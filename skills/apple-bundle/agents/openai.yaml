@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Studio Bundle · Apple Style"
+  short_description: "Apresentar um pacote · Apple Style"
+  default_prompt: "Use $apple-bundle para criar uma animação com esta ideia — Apresente um tablet com capa e caneta."

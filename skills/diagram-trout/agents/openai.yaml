@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rainbow Trout · Diagram Explainers"
+  short_description: "Ficha ilustrada de espécie ou peça · Diagram Explainers"
+  default_prompt: "Use $diagram-trout para criar uma animação com esta ideia — Faça uma prancha sobre as asas da libélula."

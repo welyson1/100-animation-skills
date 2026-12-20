@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coastal Light · Premium SaaS"
+  short_description: "Comparar momentos do dia · Premium SaaS"
+  default_prompt: "Use $saas-daylight para criar uma animação com esta ideia — Compare a mesma fachada em quatro horários."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fresh Pears · Premium SaaS"
+  short_description: "Responder a uma mudança de quantidade · Premium SaaS"
+  default_prompt: "Use $saas-quantity para criar uma animação com esta ideia — Mude o pedido de uma para duas caixas de peras."

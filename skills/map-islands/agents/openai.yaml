@@ -1,0 +1,4 @@
+interface:
+  display_name: "Island Hop · Maps"
+  short_description: "Ligar escalas de uma viagem · Maps"
+  default_prompt: "Use $map-islands para criar uma animação com esta ideia — Una as três escalas de uma viagem de barco."

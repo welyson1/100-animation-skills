@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.zip
+*.mp4
+*.mov
+*.wav
+*.blend*
+/out/
+/tmp/
+/.agents/
+/.claude/
+/.codex/
+/node_modules/
+.env
+.env.*

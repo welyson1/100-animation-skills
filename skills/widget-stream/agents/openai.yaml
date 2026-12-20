@@ -1,0 +1,4 @@
+interface:
+  display_name: "ZANEFLIX · Widgets & Pop-Ups"
+  short_description: "Abrir uma prévia sem corte · Widgets & Pop-Ups"
+  default_prompt: "Use $widget-stream para criar uma animação com esta ideia — Do catálogo de cursos à primeira aula em tela cheia."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summit Club · 3D Documentary"
+  short_description: "Celebrar uma conquista em miniatura · 3D Documentary"
+  default_prompt: "Use $doc3d-summit para criar uma animação com esta ideia — Uma montanhista chega ao cume em miniatura."

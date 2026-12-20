@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plays This Week · Widgets & Pop-Ups"
+  short_description: "Ler uma semana em sete pontos · Widgets & Pop-Ups"
+  default_prompt: "Use $widget-week para criar uma animação com esta ideia — Marque os sete dias de visitas da semana."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autumn · Widgets & Pop-Ups"
+  short_description: "Mostrar uma variação de temperatura · Widgets & Pop-Ups"
+  default_prompt: "Use $widget-autumn para criar uma animação com esta ideia — Mostre a temperatura passando de oito a doze graus."

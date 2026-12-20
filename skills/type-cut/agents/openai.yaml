@@ -1,0 +1,4 @@
+interface:
+  display_name: "Every Cut Counts · Kinetic Text"
+  short_description: "Selecionar a palavra decisiva · Kinetic Text"
+  default_prompt: "Use $type-cut para criar uma animação com esta ideia — Selecione apenas hoje em Comece hoje mesmo."

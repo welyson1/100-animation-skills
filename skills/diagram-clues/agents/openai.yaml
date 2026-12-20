@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Lost Expedition · Diagram Explainers"
+  short_description: "Reconstruir pistas em ordem · Diagram Explainers"
+  default_prompt: "Use $diagram-clues para criar uma animação com esta ideia — Quatro fotos explicam o sumiço de uma bicicleta."

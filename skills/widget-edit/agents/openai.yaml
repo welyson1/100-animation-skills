@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edit Modes · Widgets & Pop-Ups"
+  short_description: "Ativar a ferramenta central · Widgets & Pop-Ups"
+  default_prompt: "Use $widget-edit para criar uma animação com esta ideia — Ative a tesoura na barra de edição."

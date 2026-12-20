@@ -1,0 +1,4 @@
+interface:
+  display_name: "Between Scenes · Kinetic Text"
+  short_description: "Dar uma pausa contemplativa · Kinetic Text"
+  default_prompt: "Use $type-scenes para criar uma animação com esta ideia — Escreva Entre dois vales diante da serra."

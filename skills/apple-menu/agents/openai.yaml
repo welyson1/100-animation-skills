@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start a Project · Apple Style"
+  short_description: "Abrir e fechar um menu · Apple Style"
+  default_prompt: "Use $apple-menu para criar uma animação com esta ideia — Abra o menu de projeto e destaque novo roteiro."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Turmoil · Vox Documentary"
+  short_description: "Destacar um trecho de notícia · Vox Documentary"
+  default_prompt: "Use $vox-news para criar uma animação com esta ideia — Destaque o prazo no comunicado que anexei."

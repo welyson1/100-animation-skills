@@ -1,0 +1,4 @@
+interface:
+  display_name: "After Sunset · Vox Documentary"
+  short_description: "Comparar duas séries · Vox Documentary"
+  default_prompt: "Use $vox-sunset para criar uma animação com esta ideia — Compare o consumo de energia de duas casas ao anoitecer."

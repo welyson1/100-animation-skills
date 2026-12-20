@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paris In Relief · Maps"
+  short_description: "Transformar planta em maquete · Maps"
+  default_prompt: "Use $map-paris para criar uma animação com esta ideia — Faça uma maquete do bairro crescer em torno do rio."

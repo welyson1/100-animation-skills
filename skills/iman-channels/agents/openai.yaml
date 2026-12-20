@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three Channels · Iman Gadzhi Style"
+  short_description: "Indicar uma sequência pendente · Iman Gadzhi Style"
+  default_prompt: "Use $iman-channels para criar uma animação com esta ideia — Mostre dois canais ativos e um aguardando conexão."

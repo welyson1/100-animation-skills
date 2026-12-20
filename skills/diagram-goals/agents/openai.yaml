@@ -1,0 +1,4 @@
+interface:
+  display_name: "City In Bloom · Diagram Explainers"
+  short_description: "Progresso de metas · Diagram Explainers"
+  default_prompt: "Use $diagram-goals para criar uma animação com esta ideia — Mostre o avanço de três metas da horta coletiva."

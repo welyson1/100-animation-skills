@@ -1,0 +1,4 @@
+interface:
+  display_name: "From Script to Screen · Diagram Explainers"
+  short_description: "Cronologia de marcos · Diagram Explainers"
+  default_prompt: "Use $diagram-timeline para criar uma animação com esta ideia — Do primeiro rascunho ao lançamento do podcast."

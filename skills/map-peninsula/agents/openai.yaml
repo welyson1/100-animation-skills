@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Italian Peninsula · Maps"
+  short_description: "Dar materialidade a uma região · Maps"
+  default_prompt: "Use $map-peninsula para criar uma animação com esta ideia — Destaque a península e as ilhas em um mapa de papel."

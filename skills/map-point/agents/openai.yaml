@@ -1,0 +1,4 @@
+interface:
+  display_name: "Signal Acquired · Maps"
+  short_description: "Destacar um ponto na vista aérea · Maps"
+  default_prompt: "Use $map-point para criar uma animação com esta ideia — Localize a estação de trem numa cidade imaginária."

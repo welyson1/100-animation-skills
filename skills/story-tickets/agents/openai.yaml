@@ -1,0 +1,4 @@
+interface:
+  display_name: "Four Tickets · 2D Storytelling"
+  short_description: "Explicar uma troca · 2D Storytelling"
+  default_prompt: "Use $story-tickets para criar uma animação com esta ideia — Troque quatro bilhetes por uma entrada."

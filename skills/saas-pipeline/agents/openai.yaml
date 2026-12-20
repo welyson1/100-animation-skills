@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Pipeline · Premium SaaS"
+  short_description: "Demonstrar uma transformação · Premium SaaS"
+  default_prompt: "Use $saas-pipeline para criar uma animação com esta ideia — Conecte uma consulta a um rascunho comercial."

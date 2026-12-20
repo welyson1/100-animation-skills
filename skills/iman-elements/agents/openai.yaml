@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rare Elements · Iman Gadzhi Style"
+  short_description: "Comparar três atributos · Iman Gadzhi Style"
+  default_prompt: "Use $iman-elements para criar uma animação com esta ideia — Compare preço, prazo e qualidade de uma proposta."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Night Shift · Vox Documentary"
+  short_description: "Apresentar uma dupla · Vox Documentary"
+  default_prompt: "Use $vox-shift para criar uma animação com esta ideia — Apresente a dupla que mantém a fábrica acordada."

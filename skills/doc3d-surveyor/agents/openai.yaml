@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Surveyor · 3D Documentary"
+  short_description: "Marcar um percurso de campo · 3D Documentary"
+  default_prompt: "Use $doc3d-surveyor para criar uma animação com esta ideia — Uma cientista acompanha os marcos da geleira."

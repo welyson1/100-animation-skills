@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audience Retention · Iman Gadzhi Style"
+  short_description: "Interpretar retenção · Iman Gadzhi Style"
+  default_prompt: "Use $iman-retention para criar uma animação com esta ideia — Destaque na curva o ponto de queda de audiência."

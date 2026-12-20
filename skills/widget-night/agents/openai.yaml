@@ -1,0 +1,4 @@
+interface:
+  display_name: "Night Mode · Widgets & Pop-Ups"
+  short_description: "Trocar o tema da tela · Widgets & Pop-Ups"
+  default_prompt: "Use $widget-night para criar uma animação com esta ideia — Passe pelo automático até o modo noturno."

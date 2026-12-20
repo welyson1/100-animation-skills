@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Offer · Iman Gadzhi Style"
+  short_description: "Ligar problema e proposta · Iman Gadzhi Style"
+  default_prompt: "Use $iman-offer para criar uma animação com esta ideia — Ligue a fila de pedidos à proposta de agendamento."

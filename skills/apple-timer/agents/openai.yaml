@@ -1,0 +1,4 @@
+interface:
+  display_name: "Focus Timer · Apple Style"
+  short_description: "Sincronizar contador e arco · Apple Style"
+  default_prompt: "Use $apple-timer para criar uma animação com esta ideia — Transforme quinze minutos de leitura em um arco."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Made in Frame · Apple Style"
+  short_description: "Escolher uma categoria · Apple Style"
+  default_prompt: "Use $apple-category para criar uma animação com esta ideia — Selecione retrato em uma biblioteca de fotos."

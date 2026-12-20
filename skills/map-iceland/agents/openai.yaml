@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iceland After Dark · Maps"
+  short_description: "Revelar um litoral · Maps"
+  default_prompt: "Use $map-iceland para criar uma animação com esta ideia — Ilumine o litoral de uma ilha ao anoitecer."

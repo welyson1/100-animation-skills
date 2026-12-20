@@ -1,0 +1,13 @@
+{
+  "name": "100-animation-skills",
+  "owner": {
+    "name": "welyson1"
+  },
+  "plugins": [
+    {
+      "name": "viral",
+      "source": "./",
+      "description": "100 skills de animação em português, organizadas em dez estilos e instaláveis como um único plugin."
+    }
+  ]
+}
